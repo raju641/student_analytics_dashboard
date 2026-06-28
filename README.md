@@ -22,5 +22,5 @@ Visualizations: Math Score Distribution and performance correlation analysis.
 2. Run the application using the following command:
 
 ```bash
-streamlit run app.py
+python -m streamlit run dashboard/app.py
 ```
